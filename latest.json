@@ -1,13 +1,13 @@
 {
-  "version": "1.5.30",
+  "version": "1.5.31",
   "electron": true,
-  "sha256": "defbfff4ad78b8a901692ebf36d32493b2a0607b7766900df603a94274d3f97d",
-  "size": 88237352,
+  "sha256": "37b1fb48781db143c52efb2eec634844bce70eb169fb70eea48623db274ab1d1",
+  "size": 88211606,
   "app": {
-    "sha256": "af41294bbee69710447ab943ab4a32a8391ca8fedb655db979fa3e597ca44dda",
-    "size": 11931972
+    "sha256": "8e9d6d5c3c0a876a1e7244e3909436d147fc7f06605cadfff2940aa6876e0ec4",
+    "size": 11934826
   },
-  "at": "2026-12-17T05:14:05.123Z",
+  "at": "2026-12-17T05:34:20.680Z",
   "exe": {
     "sha256": "20d570b5db75fc0aac8bfeeed9e512f499a8b39ea1a0ceaf7baf8581ec7f62e2",
     "size": 33366026
